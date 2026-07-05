@@ -1,8 +1,10 @@
 # 💫 About Me:
-# Hi, I'm Ali Haider 👋<br><br>I'm a Computer Science undergraduate passionate about building modern and user-friendly applications. My skills include Full-Stack Web Development, Android Development using Kotlin, and UI/UX Design fundamentals with Figma. I enjoy learning new technologies, solving real-world problems, and creating impactful digital experiences.
 
-🚀 Tech Interests: Full-Stack Development, Android Apps, UI/UX Design, and Software Engineering..<br>
+### Hi, I'm Ali Haider 👋
 
+I'm a Computer Science undergraduate passionate about building modern and user-friendly applications. My skills include Full-Stack Web Development, Android Development using Kotlin, and UI/UX Design fundamentals with Figma. I enjoy learning new technologies, solving real-world problems, and creating impactful digital experiences.
+
+🚀 Tech Interests: Full-Stack Development, Android Apps, UI/UX Design, and Software Engineering.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/haider_builds) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ali-haider-60458536a/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:buildbyhaider@gmail.com) 
